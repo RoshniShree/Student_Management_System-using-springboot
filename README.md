@@ -12,7 +12,7 @@ A beginner-friendly REST API project built with Java 21, Spring Boot, Spring Dat
 
 ## Technologies
 - Java 21
-- Spring Boot 3.5.7
+- Spring Boot 4.2.0
 - Spring Web
 - Spring Data JPA / Hibernate
 - MySQL
