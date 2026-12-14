@@ -91,6 +91,3 @@ Use this body for POST and PUT requests in Postman:
 
 For POST and PUT, choose **Body → raw → JSON** in Postman.
 
-## Notes
-- This is a learning project and does not include authentication or authorization.
-- Do not commit real database passwords to a public GitHub repository. Use environment variables for credentials.
